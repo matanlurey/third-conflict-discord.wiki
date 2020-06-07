@@ -163,7 +163,7 @@ troops invade Alfa
 By default, it will auto-select all planets and all available troops. You can also specify:
 
 ```
-troops unload Alfa --planet 2 --troops 25
+troops unload Alfa 25 --planet 2
 ``
 
 ## Advanced Tips
